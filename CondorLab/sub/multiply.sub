@@ -1,0 +1,7 @@
+universe = vanilla
+executable = multiply.exe
+arguments = $(Process) $(Process)
+output = multiply_out.$(Process).txt
+error = multiply_err.$(Process).txt
+log = multiply.log
+queue 3

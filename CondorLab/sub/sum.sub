@@ -1,0 +1,7 @@
+universe = vanilla
+executable = sum_range.exe
+arguments = "2 5 50"
+output = sum_range.out
+error = sum_range.error
+log = sum_range.log
+queue

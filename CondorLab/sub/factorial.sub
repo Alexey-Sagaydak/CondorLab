@@ -1,0 +1,7 @@
+universe = vanilla
+executable = factorial.exe
+arguments = "10"
+output = factorial.out
+error = factorial.error
+log = factorial.log
+queue
